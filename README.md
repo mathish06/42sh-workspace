@@ -235,3 +235,8 @@ make coverage
 ## Authors
 
 - **Mathis** — Epitech TEK1 — 2025/2026
+- **Loan** — Epitech TEK1 — 2025/2026
+- **Matthis** — Epitech TEK1 — 2025/2026
+- **Safwan** — Epitech TEK1 — 2025/2026
+- **Victor** — Epitech TEK1 — 2025/2026
+
