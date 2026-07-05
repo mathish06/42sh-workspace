@@ -4,3 +4,6 @@ libmy.a
 42sh
 unit_tests
 *.o
+rendu.
+rendu.txt
+coverage.html
